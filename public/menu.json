@@ -523,7 +523,7 @@
     {
       "id": "p050",
       "name": "CHOCOLAT CHAUD",
-      "price": 300,
+      "price": 400,
       "desc": "",
       "tag": "",
       "image": "Brunch_Co_CHOCOLAT_CHAUD.png",
@@ -978,7 +978,7 @@
       "tag": "",
       "image": "/api/image/9ea37e42-f860-4510-be07-0cc0600c7bad",
       "cat": "TIRAMISU",
-      "available": true
+      "available": false
     },
     {
       "id": "p096",
@@ -1018,7 +1018,7 @@
       "tag": "",
       "image": "",
       "cat": "CHEESE-CAKE",
-      "available": true
+      "available": false
     },
     {
       "id": "p100",
