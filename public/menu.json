@@ -414,7 +414,7 @@
     {
       "id": "p039",
       "name": "CHOCOLAT",
-      "price": 350,
+      "price": 400,
       "desc": "",
       "tag": "",
       "image": "Brunch_Co_CHOCOLAT.png",
@@ -1004,7 +1004,7 @@
     {
       "id": "p098",
       "name": "TIRAMISU CHOCOLAT",
-      "price": 500,
+      "price": 550,
       "desc": "",
       "tag": "",
       "image": "/api/image/61196f7c-848e-4fcb-b89b-a5ca6cf00855",
@@ -1349,6 +1349,16 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_CHOCOLAT.png",
       "cat": "SWEET CROISSANTS",
+      "available": true
+    },
+    {
+      "id": "pmx7p0a5a",
+      "name": "PASTA SALAD",
+      "price": 750,
+      "desc": "",
+      "tag": "",
+      "image": "",
+      "cat": "COLD DRINKS",
       "available": true
     }
   ],
