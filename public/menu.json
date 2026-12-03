@@ -27,7 +27,8 @@
     "SWEET CROISSANTS"
   ],
   "hiddenCats": [
-    "AFFOGATO"
+    "AFFOGATO",
+    "GELATO"
   ],
   "items": [
     {
@@ -963,7 +964,7 @@
     {
       "id": "p094",
       "name": "TIRAMISU FRUIT",
-      "price": 497,
+      "price": 650,
       "desc": "",
       "tag": "",
       "image": "/api/image/e63ae1f2-18be-4062-a230-5384bda65cc2",
