@@ -28,7 +28,8 @@
   ],
   "hiddenCats": [
     "AFFOGATO",
-    "GELATO"
+    "GELATO",
+    "CHEESE-CAKE"
   ],
   "items": [
     {
@@ -869,7 +870,7 @@
       "tag": "",
       "image": "Brunch_Co_SALMON_TOAST.png",
       "cat": "SAVORY TOASTS",
-      "available": true
+      "available": false
     },
     {
       "id": "p085",
