@@ -870,7 +870,7 @@
       "tag": "",
       "image": "Brunch_Co_SALMON_TOAST.png",
       "cat": "SAVORY TOASTS",
-      "available": false
+      "available": true
     },
     {
       "id": "p085",
@@ -880,7 +880,7 @@
       "tag": "",
       "image": "Brunch_Co_SPINACH_TOAST.png",
       "cat": "SAVORY TOASTS",
-      "available": false
+      "available": true
     },
     {
       "id": "p086",
@@ -940,7 +940,7 @@
       "tag": "Populaire",
       "image": "Brunch_Co_CESAR.png",
       "cat": "SALADS",
-      "available": false
+      "available": true
     },
     {
       "id": "p092",
@@ -1170,7 +1170,7 @@
       "tag": "",
       "image": "",
       "cat": "CAKES",
-      "available": true
+      "available": false
     },
     {
       "id": "p115",
