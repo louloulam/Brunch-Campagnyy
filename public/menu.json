@@ -230,7 +230,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_D_ORANGE.png",
       "cat": "NATURAL JUICE",
-      "available": false
+      "available": true
     },
     {
       "id": "p021",
@@ -390,7 +390,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_SALMON.png",
       "cat": "SAVORY CROISSANTS",
-      "available": false
+      "available": true
     },
     {
       "id": "p037",
