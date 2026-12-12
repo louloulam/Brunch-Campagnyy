@@ -96,6 +96,7 @@ summary{cursor:pointer;font-weight:700;font-size:.9rem}
         <select id="filter"></select>
         <button class="btn" id="add">+ Nouveau plat</button>
       </div>
+      <button class="btn sec" id="manage-cats">🗂️ Gérer les catégories (ajouter, renommer, ordre, déplacer des plats)</button>
       <div class="stats"><span class="chip" id="stat-on"></span><span class="chip warn" id="stat-off"></span></div>
     </div>
     <div id="list"></div>
@@ -238,9 +239,10 @@ summary{cursor:pointer;font-weight:700;font-size:.9rem}
     data.categories.forEach(function (c) {
       if (f !== 'all' && f !== c) return;
       var list = data.items.filter(function (i) { return i.cat === c && (!q || norm(i.name).indexOf(q) > -1); });
-      if (!list.length) return;
+      if (!list.length && q) return;
       var hc = hiddenCat(c);
       html += '<h2 class="cat"><span>' + esc(c) + ' (' + list.length + ')</span><button class="sw ' + (hc ? 'off' : 'on') + '" data-cat="' + esc(c) + '">' + (hc ? '○ Catégorie masquée' : '● Catégorie visible') + '</button></h2>';
+      if (!list.length) html += '<p style="color:#78716c;font-size:.85rem;margin:.2rem .2rem .6rem">Aucun plat ici. Utilisez « Gérer les catégories » pour y déplacer des plats, ou « + Nouveau plat ».</p>';
       list.forEach(function (i) {
         var ok = i.available !== false;
         html += '<div class="item' + ((ok && !hc) ? '' : ' out') + '" data-id="' + esc(i.id) + '">' +
@@ -282,6 +284,90 @@ summary{cursor:pointer;font-weight:700;font-size:.9rem}
     data.hiddenCats = [];
     renderList(); save();
   });
+
+  /* ---------- Gestion des catégories ---------- */
+  $('manage-cats').addEventListener('click', openCats);
+
+  function openCats() {
+    var root = $('modal-root');
+    function draw() {
+      var rows = data.categories.map(function (c, n) {
+        var count = data.items.filter(function (i) { return i.cat === c; }).length;
+        return '<div class="item" data-i="' + n + '" style="padding:.5rem .6rem;flex-wrap:wrap">' +
+          '<div class="info" style="cursor:default;min-width:8rem"><b>' + esc(c) + '</b><span style="color:#78716c;font-family:inherit;font-weight:500">' + count + ' plat' + (count > 1 ? 's' : '') + '</span></div>' +
+          '<button class="btn sec" data-a="pick" style="padding:.4rem .6rem;font-size:.75rem">+ Plats</button>' +
+          '<button class="btn sec" data-a="up" style="padding:.4rem .6rem">▲</button>' +
+          '<button class="btn sec" data-a="down" style="padding:.4rem .6rem">▼</button>' +
+          '<button class="btn sec" data-a="ren" style="padding:.4rem .6rem">✎</button>' +
+          '<button class="btn danger" data-a="del" style="padding:.4rem .6rem">🗑</button></div>';
+      }).join('');
+      root.innerHTML = '<div class="overlay"><div class="sheet"><h3>Catégories</h3>' +
+        '<div class="row2"><input type="text" id="nc" placeholder="Nouvelle catégorie…"><button class="btn" id="nc-add" style="flex:0 0 auto">Ajouter</button></div>' +
+        '<div style="margin-top:1rem">' + rows + '</div>' +
+        '<div class="actions"><button class="btn" id="cats-close">Terminé</button></div></div></div>';
+    }
+    function changed() { renderAll(); save(); draw(); }
+    draw();
+    root.onclick = function (e) {
+      if (e.target.closest('#cats-close')) { root.onclick = null; root.innerHTML = ''; renderAll(); return; }
+      if (e.target.closest('#nc-add')) {
+        var name = ($('nc').value || '').trim().toUpperCase();
+        if (!name) { $('nc').focus(); return; }
+        if (data.categories.indexOf(name) > -1) { toast('Cette catégorie existe déjà.', true); return; }
+        data.categories.push(name);
+        changed(); toast('Catégorie ajoutée');
+        return;
+      }
+      var btn = e.target.closest('[data-a]'); if (!btn) return;
+      var row = btn.closest('[data-i]'); var n = Number(row.getAttribute('data-i'));
+      var c = data.categories[n], a = btn.getAttribute('data-a');
+      if (a === 'up' && n > 0) { data.categories.splice(n - 1, 0, data.categories.splice(n, 1)[0]); changed(); }
+      else if (a === 'down' && n < data.categories.length - 1) { data.categories.splice(n + 1, 0, data.categories.splice(n, 1)[0]); changed(); }
+      else if (a === 'ren') {
+        var nn = (prompt('Nouveau nom de la catégorie :', c) || '').trim().toUpperCase();
+        if (!nn || nn === c) return;
+        if (data.categories.indexOf(nn) > -1) { toast('Ce nom existe déjà.', true); return; }
+        data.categories[n] = nn;
+        data.items.forEach(function (i) { if (i.cat === c) i.cat = nn; });
+        data.hiddenCats = (data.hiddenCats || []).map(function (x) { return x === c ? nn : x; });
+        changed();
+      }
+      else if (a === 'del') {
+        var count = data.items.filter(function (i) { return i.cat === c; }).length;
+        if (count) { toast('Déplacez d\u2019abord les ' + count + ' plat(s) de cette catégorie vers une autre.', true); return; }
+        if (!confirm('Supprimer la catégorie « ' + c + ' » ?')) return;
+        data.categories.splice(n, 1);
+        data.hiddenCats = (data.hiddenCats || []).filter(function (x) { return x !== c; });
+        changed();
+      }
+      else if (a === 'pick') { openPicker(c, openCats); }
+    };
+  }
+
+  // Choisir des plats existants et les déplacer dans une catégorie
+  function openPicker(cat, back) {
+    var root = $('modal-root');
+    root.onclick = null;
+    var rows = data.items.filter(function (i) { return i.cat !== cat; }).map(function (i) {
+      return '<label data-n="' + esc(norm(i.name + ' ' + i.cat)) + '" style="display:flex;gap:.6rem;align-items:center;margin:0;padding:.55rem .3rem;border-bottom:1px solid #f5f5f4;font-size:.9rem;font-weight:500;color:#1c1917">' +
+        '<input type="checkbox" value="' + esc(i.id) + '" style="width:auto"><span style="flex:1">' + esc(i.name) + '</span><span style="color:#78716c;font-size:.7rem">' + esc(i.cat) + '</span></label>';
+    }).join('');
+    root.innerHTML = '<div class="overlay"><div class="sheet"><h3>Déplacer des plats vers « ' + esc(cat) + ' »</h3>' +
+      '<input type="search" id="pk-q" placeholder="Rechercher un plat…"><div id="pk-list" style="margin-top:.6rem">' + rows + '</div>' +
+      '<div class="actions"><button class="btn sec" id="pk-cancel">Retour</button><button class="btn" id="pk-ok">Déplacer</button></div></div></div>';
+    $('pk-q').addEventListener('input', function () {
+      var q = norm($('pk-q').value);
+      Array.prototype.forEach.call($('pk-list').children, function (l) { l.style.display = !q || l.getAttribute('data-n').indexOf(q) > -1 ? '' : 'none'; });
+    });
+    $('pk-cancel').addEventListener('click', back);
+    $('pk-ok').addEventListener('click', function () {
+      var ids = Array.prototype.map.call($('pk-list').querySelectorAll('input:checked'), function (x) { return x.value; });
+      if (!ids.length) { toast('Cochez au moins un plat.', true); return; }
+      data.items.forEach(function (i) { if (ids.indexOf(i.id) > -1) i.cat = cat; });
+      renderAll(); save(); toast(ids.length + ' plat(s) déplacé(s)');
+      back();
+    });
+  }
 
   /* ---------- Édition d'un plat ---------- */
   $('add').addEventListener('click', function () {
