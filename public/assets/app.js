@@ -39,9 +39,12 @@
   function norm(s) {
     return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
-  function visibleItems() {
+  function shownCats(i) {
     var hidden = state.data.hiddenCats || [];
-    return (state.data.items || []).filter(function (i) { return i.available !== false && hidden.indexOf(i.cat) === -1; });
+    return [i.cat].concat(i.also || []).filter(function (c) { return hidden.indexOf(c) === -1; });
+  }
+  function visibleItems() {
+    return (state.data.items || []).filter(function (i) { return i.available !== false && shownCats(i).length > 0; });
   }
 
   function load() {
@@ -92,7 +95,7 @@
     applyTheme(d.theme);
     var items = visibleItems();
     var counts = {};
-    items.forEach(function (i) { counts[i.cat] = (counts[i.cat] || 0) + 1; });
+    items.forEach(function (i) { shownCats(i).forEach(function (c) { counts[c] = (counts[c] || 0) + 1; }); });
     var cats = (d.categories || []).filter(function (c) { return counts[c]; });
     if (state.cat !== 'all' && !counts[state.cat]) state.cat = 'all';
 
@@ -139,7 +142,7 @@
   function filtered() {
     var q = norm(state.q.trim());
     return visibleItems().filter(function (i) {
-      if (state.cat !== 'all' && i.cat !== state.cat) return false;
+      if (state.cat !== 'all' && shownCats(i).indexOf(state.cat) === -1) return false;
       if (!q) return true;
       return norm(i.name).indexOf(q) > -1 || norm(i.desc).indexOf(q) > -1;
     });

@@ -26,6 +26,7 @@ function clean(body) {
     tag: str(i.tag, 40),
     image: str(i.image, 300),
     cat: str(i.cat, 80),
+    also: Array.isArray(i.also) ? i.also.slice(0, 30).map((c) => str(c, 80)) : [],
     available: i.available !== false,
   }));
   const categories = body.categories.slice(0, 100).map((c) => str(c, 80));
@@ -33,6 +34,8 @@ function clean(body) {
     .slice(0, 100)
     .map((c) => str(c, 80))
     .filter((c) => categories.includes(c));
+  // Catégories supplémentaires d'un plat : seulement des catégories existantes, différentes de la principale
+  items.forEach((i) => { i.also = [...new Set(i.also)].filter((c) => categories.includes(c) && c !== i.cat); });
   const info = {};
   for (const k of ["name", "tagline", "address", "phone", "email", "hours", "instagram", "facebook", "note"]) {
     info[k] = str(body.info?.[k], 600);
