@@ -29,9 +29,7 @@
   "hiddenCats": [
     "AFFOGATO",
     "GELATO",
-    "CHEESE-CAKE",
-    "CAKES",
-    "BROWNIES"
+    "CAKES"
   ],
   "items": [
     {
@@ -42,6 +40,7 @@
       "tag": "Best Seller",
       "image": "Brunch_Co_Ice_coffee.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -52,6 +51,7 @@
       "tag": "",
       "image": "Brunch_Co_VANILLA_ICED_LATTE.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -62,6 +62,7 @@
       "tag": "",
       "image": "Brunch_Co_AMERICANO_PEACH_CREAM.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -72,6 +73,7 @@
       "tag": "",
       "image": "Brunch_Co_TIRAMISU_ICED_COFFEE.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -82,6 +84,7 @@
       "tag": "",
       "image": "Brunch_Co_ICE_LATTE.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -92,6 +95,7 @@
       "tag": "",
       "image": "Brunch_Co_ORANGE_ICE_AMERICANO.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -102,6 +106,7 @@
       "tag": "",
       "image": "Brunch_Co_SPANISH_LATTE.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -112,6 +117,7 @@
       "tag": "",
       "image": "Brunch_Co_ICE_MOCCHA.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -122,6 +128,7 @@
       "tag": "",
       "image": "Brunch_Co_ICE_MOCCHA_STRAWBERRY.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -132,6 +139,7 @@
       "tag": "",
       "image": "Brunch_Co_ICE_MOCCHA_PISTACHIO.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -142,6 +150,7 @@
       "tag": "",
       "image": "Brunch_Co_Ice_Caramel_Latte.png",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -152,6 +161,7 @@
       "tag": "",
       "image": "Brunch_Co_MATCHA_MANGUE.png",
       "cat": "MATCHA HOT/COLD",
+      "also": [],
       "available": true
     },
     {
@@ -162,6 +172,7 @@
       "tag": "",
       "image": "Brunch_Co_MATCHA_CLASSIQUE.png",
       "cat": "MATCHA HOT/COLD",
+      "also": [],
       "available": true
     },
     {
@@ -172,6 +183,7 @@
       "tag": "",
       "image": "Brunch_Co_MATCHA_STRAWBERRY.png",
       "cat": "MATCHA HOT/COLD",
+      "also": [],
       "available": true
     },
     {
@@ -182,6 +194,7 @@
       "tag": "",
       "image": "Brunch_Co_MATCHA_CARAMEL.png",
       "cat": "MATCHA HOT/COLD",
+      "also": [],
       "available": true
     },
     {
@@ -192,6 +205,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_DE_FRAISE.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -202,6 +216,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_DE_MANGUE.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -212,6 +227,7 @@
       "tag": "",
       "image": "Brunch_Co_COCKTAIL.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -222,6 +238,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_DE_BANANE.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": false
     },
     {
@@ -232,6 +249,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_D_ORANGE.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -242,6 +260,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_DE_CITRON.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -252,6 +271,7 @@
       "tag": "",
       "image": "Brunch_Co_JUS_D_ANANAS.png",
       "cat": "NATURAL JUICE",
+      "also": [],
       "available": true
     },
     {
@@ -262,6 +282,7 @@
       "tag": "",
       "image": "Brunch_Co_PINK_LADY.png",
       "cat": "COCKTAILS",
+      "also": [],
       "available": true
     },
     {
@@ -272,6 +293,7 @@
       "tag": "",
       "image": "Brunch_Co_PINA_COLLADA.png",
       "cat": "COCKTAILS",
+      "also": [],
       "available": true
     },
     {
@@ -282,6 +304,7 @@
       "tag": "",
       "image": "Brunch_Co_BLUE_HAWAII.png",
       "cat": "COCKTAILS",
+      "also": [],
       "available": true
     },
     {
@@ -292,6 +315,7 @@
       "tag": "",
       "image": "Brunch_Co_BORA_BORA.png",
       "cat": "COCKTAILS",
+      "also": [],
       "available": true
     },
     {
@@ -302,6 +326,7 @@
       "tag": "",
       "image": "Brunch_Co_ICE_TEA.png",
       "cat": "TEA",
+      "also": [],
       "available": true
     },
     {
@@ -312,6 +337,7 @@
       "tag": "",
       "image": "Brunch_Co_LIPTON.png",
       "cat": "TEA",
+      "also": [],
       "available": true
     },
     {
@@ -322,6 +348,7 @@
       "tag": "",
       "image": "Brunch_Co_MENU_THE.png",
       "cat": "TEA",
+      "also": [],
       "available": true
     },
     {
@@ -332,6 +359,7 @@
       "tag": "",
       "image": "Brunch_Co_THE_MAISON.png",
       "cat": "TEA",
+      "also": [],
       "available": true
     },
     {
@@ -342,6 +370,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_CREVETTE.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": false
     },
     {
@@ -352,6 +381,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_SMOCKED_CHICKEN.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -362,6 +392,7 @@
       "tag": "Coup de Cœur",
       "image": "Brunch_Co_CROISSANT_SUNRISE.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -372,6 +403,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_BRUNCH_CO.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -382,6 +414,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_CHEESES.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -392,6 +425,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_SALMON.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -402,6 +436,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_AVOCADO.png",
       "cat": "SAVORY CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -412,6 +447,7 @@
       "tag": "",
       "image": "Brunch_Co_CARAMEL_BEURRE_SALE.png",
       "cat": "BROWNIES",
+      "also": [],
       "available": true
     },
     {
@@ -422,6 +458,7 @@
       "tag": "",
       "image": "Brunch_Co_CHOCOLAT.png",
       "cat": "BROWNIES",
+      "also": [],
       "available": true
     },
     {
@@ -432,6 +469,7 @@
       "tag": "",
       "image": "Brunch_Co_SIMPLE.png",
       "cat": "BROWNIES",
+      "also": [],
       "available": true
     },
     {
@@ -442,6 +480,7 @@
       "tag": "",
       "image": "Brunch_Co_CHOCOLAT_NOIR.png",
       "cat": "BROWNIES",
+      "also": [],
       "available": true
     },
     {
@@ -452,6 +491,7 @@
       "tag": "",
       "image": "Brunch_Co_PISTACHE.png",
       "cat": "BROWNIES",
+      "also": [],
       "available": true
     },
     {
@@ -462,6 +502,7 @@
       "tag": "",
       "image": "Brunch_Co_SALADE_DE_FRUITS.png",
       "cat": "FRUITS",
+      "also": [],
       "available": true
     },
     {
@@ -472,6 +513,7 @@
       "tag": "",
       "image": "",
       "cat": "FRUITS",
+      "also": [],
       "available": true
     },
     {
@@ -482,6 +524,7 @@
       "tag": "",
       "image": "Brunch_Co_DOUBLE_MIX_FRUITS.png",
       "cat": "FRUITS",
+      "also": [],
       "available": true
     },
     {
@@ -492,6 +535,7 @@
       "tag": "",
       "image": "Brunch_Co_SINGLE_MIX_FRUITS.png",
       "cat": "FRUITS",
+      "also": [],
       "available": true
     },
     {
@@ -502,6 +546,7 @@
       "tag": "",
       "image": "Brunch_Co_APPLE_CINNAMON.png",
       "cat": "YOGURT BOWL",
+      "also": [],
       "available": true
     },
     {
@@ -512,6 +557,7 @@
       "tag": "",
       "image": "/api/image/e6ed5438-51bc-4a1c-b119-6399f55b7868",
       "cat": "YOGURT BOWL",
+      "also": [],
       "available": true
     },
     {
@@ -522,6 +568,7 @@
       "tag": "",
       "image": "Brunch_Co_SUNRISE.png",
       "cat": "YOGURT BOWL",
+      "also": [],
       "available": true
     },
     {
@@ -532,6 +579,7 @@
       "tag": "",
       "image": "Brunch_Co_CHOCOLAT_CHAUD.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -542,6 +590,7 @@
       "tag": "",
       "image": "Brunch_Co_LAIT.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -552,6 +601,7 @@
       "tag": "",
       "image": "Brunch_Co_LAVAZZA.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -562,6 +612,7 @@
       "tag": "",
       "image": "Brunch_Co_CAFFE_LATTE.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -572,6 +623,7 @@
       "tag": "",
       "image": "Brunch_Co_CAPS.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -582,6 +634,7 @@
       "tag": "",
       "image": "Brunch_Co_ESPRESSO_A_EMPORTER.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -592,6 +645,7 @@
       "tag": "",
       "image": "Brunch_Co_L_OR.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -602,6 +656,7 @@
       "tag": "",
       "image": "Brunch_Co_DOLCE_GUSTO_NESCAE.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -612,6 +667,7 @@
       "tag": "",
       "image": "Brunch_Co_DOUBLE_ESPRESSO.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -622,6 +678,7 @@
       "tag": "",
       "image": "Brunch_Co_ESPRESSO.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -632,6 +689,7 @@
       "tag": "",
       "image": "Brunch_Co_CAPPUCCINO_CLASSIC.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -642,6 +700,7 @@
       "tag": "",
       "image": "/api/image/de08fb17-fc39-4529-8741-8f01a212e334",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -652,6 +711,7 @@
       "tag": "",
       "image": "Brunch_Co_CARTE_NOIR.png",
       "cat": "HOT DRINKS",
+      "also": [],
       "available": true
     },
     {
@@ -662,6 +722,7 @@
       "tag": "",
       "image": "Brunch_Co_RED_MOJITO.png",
       "cat": "MOJITOS",
+      "also": [],
       "available": true
     },
     {
@@ -672,6 +733,7 @@
       "tag": "",
       "image": "Brunch_Co_BLUE_MOJITO.png",
       "cat": "MOJITOS",
+      "also": [],
       "available": true
     },
     {
@@ -682,6 +744,7 @@
       "tag": "",
       "image": "Brunch_Co_MOJITO_JUICE.png",
       "cat": "MOJITOS",
+      "also": [],
       "available": true
     },
     {
@@ -692,6 +755,7 @@
       "tag": "",
       "image": "Brunch_Co_CLASSIC.png",
       "cat": "MOJITOS",
+      "also": [],
       "available": true
     },
     {
@@ -702,6 +766,7 @@
       "tag": "",
       "image": "Brunch_Co_CREAMY_MOJITO.png",
       "cat": "MOJITOS",
+      "also": [],
       "available": true
     },
     {
@@ -712,6 +777,7 @@
       "tag": "",
       "image": "Brunch_Co_NUTELLA.png",
       "cat": "MILKSHAKES",
+      "also": [],
       "available": true
     },
     {
@@ -722,6 +788,7 @@
       "tag": "",
       "image": "Brunch_Co_STRAWBERRY.png",
       "cat": "MILKSHAKES",
+      "also": [],
       "available": true
     },
     {
@@ -732,6 +799,7 @@
       "tag": "",
       "image": "Brunch_Co_LOTUS.png",
       "cat": "MILKSHAKES",
+      "also": [],
       "available": true
     },
     {
@@ -742,6 +810,7 @@
       "tag": "",
       "image": "Brunch_Co_BANANE.png",
       "cat": "MILKSHAKES",
+      "also": [],
       "available": true
     },
     {
@@ -752,6 +821,7 @@
       "tag": "",
       "image": "/api/image/9db69bfd-42c3-4ba4-be6e-2c1c59f560bd",
       "cat": "MILKSHAKES",
+      "also": [],
       "available": true
     },
     {
@@ -762,6 +832,7 @@
       "tag": "",
       "image": "Brunch_Co_HONEY_SMOOTHIE.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -772,6 +843,7 @@
       "tag": "",
       "image": "Brunch_Co_POWER_SMOOTHIE.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -782,6 +854,7 @@
       "tag": "",
       "image": "Brunch_Co_GINGER_DETOX.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -792,6 +865,7 @@
       "tag": "",
       "image": "Brunch_Co_EASY_DETOX.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -802,6 +876,7 @@
       "tag": "",
       "image": "Brunch_Co_GLOW_DETOX.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -812,6 +887,7 @@
       "tag": "",
       "image": "Brunch_Co_GREEN_DETOX.png",
       "cat": "DETOX/SMOOTHIES",
+      "also": [],
       "available": true
     },
     {
@@ -822,6 +898,7 @@
       "tag": "",
       "image": "Brunch_Co_MUSHROOM_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": false
     },
     {
@@ -832,6 +909,7 @@
       "tag": "",
       "image": "Brunch_Co_EGGPLANT_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": false
     },
     {
@@ -842,6 +920,7 @@
       "tag": "",
       "image": "/api/image/004e2547-6444-42f9-a278-0e745a91c39d",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -852,6 +931,7 @@
       "tag": "",
       "image": "Brunch_Co_TUNA_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -862,6 +942,7 @@
       "tag": "",
       "image": "/api/image/2bf7189f-c608-456b-b4b5-2ffe753fc6d7",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": false
     },
     {
@@ -872,6 +953,7 @@
       "tag": "",
       "image": "Brunch_Co_SALMON_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -882,6 +964,7 @@
       "tag": "",
       "image": "Brunch_Co_SPINACH_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -892,6 +975,7 @@
       "tag": "",
       "image": "Brunch_Co_TOMATO_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -902,6 +986,7 @@
       "tag": "",
       "image": "Brunch_Co_AVOCADO_TOAST.png",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -912,6 +997,7 @@
       "tag": "",
       "image": "/api/image/3e733b68-2f50-4049-acc9-f453e5dc101c",
       "cat": "SAVORY TOASTS",
+      "also": [],
       "available": true
     },
     {
@@ -922,6 +1008,7 @@
       "tag": "",
       "image": "Brunch_Co_GREEK.png",
       "cat": "SALADS",
+      "also": [],
       "available": true
     },
     {
@@ -932,6 +1019,7 @@
       "tag": "",
       "image": "Brunch_Co_NICOISE.png",
       "cat": "SALADS",
+      "also": [],
       "available": true
     },
     {
@@ -942,6 +1030,7 @@
       "tag": "Populaire",
       "image": "Brunch_Co_CESAR.png",
       "cat": "SALADS",
+      "also": [],
       "available": true
     },
     {
@@ -952,6 +1041,7 @@
       "tag": "",
       "image": "Brunch_Co_SALMON.png",
       "cat": "SALADS",
+      "also": [],
       "available": true
     },
     {
@@ -962,6 +1052,7 @@
       "tag": "",
       "image": "/api/image/710eacf6-2190-4133-8ed0-d36aa6bd614a",
       "cat": "TIRAMISU",
+      "also": [],
       "available": true
     },
     {
@@ -972,6 +1063,7 @@
       "tag": "",
       "image": "/api/image/e63ae1f2-18be-4062-a230-5384bda65cc2",
       "cat": "TIRAMISU",
+      "also": [],
       "available": true
     },
     {
@@ -982,6 +1074,7 @@
       "tag": "",
       "image": "/api/image/9ea37e42-f860-4510-be07-0cc0600c7bad",
       "cat": "TIRAMISU",
+      "also": [],
       "available": false
     },
     {
@@ -992,6 +1085,7 @@
       "tag": "",
       "image": "/api/image/929e9eee-9699-468b-a9d6-335d265b9996",
       "cat": "TIRAMISU",
+      "also": [],
       "available": true
     },
     {
@@ -1002,6 +1096,7 @@
       "tag": "",
       "image": "/api/image/8f0fcb05-cfee-4a4b-85b4-f5da6eb4b4f7",
       "cat": "TIRAMISU",
+      "also": [],
       "available": true
     },
     {
@@ -1012,6 +1107,7 @@
       "tag": "",
       "image": "/api/image/61196f7c-848e-4fcb-b89b-a5ca6cf00855",
       "cat": "TIRAMISU",
+      "also": [],
       "available": true
     },
     {
@@ -1022,6 +1118,7 @@
       "tag": "",
       "image": "",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": false
     },
     {
@@ -1032,6 +1129,7 @@
       "tag": "",
       "image": "",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1042,6 +1140,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESECAKE_FERRERO.png",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1052,6 +1151,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESECAKE_PISTACHE.png",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1062,6 +1162,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESECAKE_MANGUE.png",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1072,6 +1173,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESECAKE_FRAISE.png",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1082,6 +1184,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESECAKE_LOTUS.png",
       "cat": "CHEESE-CAKE",
+      "also": [],
       "available": true
     },
     {
@@ -1092,6 +1195,7 @@
       "tag": "",
       "image": "",
       "cat": "AFFOGATO",
+      "also": [],
       "available": true
     },
     {
@@ -1102,6 +1206,7 @@
       "tag": "",
       "image": "",
       "cat": "AFFOGATO",
+      "also": [],
       "available": true
     },
     {
@@ -1112,6 +1217,7 @@
       "tag": "",
       "image": "",
       "cat": "AFFOGATO",
+      "also": [],
       "available": true
     },
     {
@@ -1122,6 +1228,7 @@
       "tag": "",
       "image": "",
       "cat": "AFFOGATO",
+      "also": [],
       "available": true
     },
     {
@@ -1132,6 +1239,7 @@
       "tag": "",
       "image": "",
       "cat": "SWEET TOAST",
+      "also": [],
       "available": true
     },
     {
@@ -1142,6 +1250,7 @@
       "tag": "",
       "image": "",
       "cat": "SWEET TOAST",
+      "also": [],
       "available": false
     },
     {
@@ -1152,6 +1261,7 @@
       "tag": "",
       "image": "",
       "cat": "SWEET TOAST",
+      "also": [],
       "available": true
     },
     {
@@ -1162,6 +1272,7 @@
       "tag": "",
       "image": "",
       "cat": "CAKES",
+      "also": [],
       "available": false
     },
     {
@@ -1172,6 +1283,7 @@
       "tag": "",
       "image": "",
       "cat": "CAKES",
+      "also": [],
       "available": false
     },
     {
@@ -1182,6 +1294,7 @@
       "tag": "",
       "image": "",
       "cat": "CAKES",
+      "also": [],
       "available": false
     },
     {
@@ -1192,6 +1305,7 @@
       "tag": "",
       "image": "Brunch_Co_TROMPE_L_OEIL.png",
       "cat": "CAKES",
+      "also": [],
       "available": false
     },
     {
@@ -1202,6 +1316,7 @@
       "tag": "",
       "image": "Brunch_Co_SALMON_BRUNCH.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": true
     },
     {
@@ -1212,6 +1327,7 @@
       "tag": "",
       "image": "Brunch_Co_BRUNCH_CO.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": true
     },
     {
@@ -1222,6 +1338,7 @@
       "tag": "",
       "image": "Brunch_Co_AVOCADO_BRUNCH.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": true
     },
     {
@@ -1232,6 +1349,7 @@
       "tag": "",
       "image": "Brunch_Co_CLASSIC_BRUNCH.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": true
     },
     {
@@ -1242,6 +1360,7 @@
       "tag": "",
       "image": "Brunch_Co_CHEESES_BRUNCH.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": true
     },
     {
@@ -1252,6 +1371,7 @@
       "tag": "",
       "image": "Brunch_Co_MUSHROOM_BRUNCH.png",
       "cat": "CLASSICS",
+      "also": [],
       "available": false
     },
     {
@@ -1262,6 +1382,7 @@
       "tag": "",
       "image": "",
       "cat": "SANDWICH",
+      "also": [],
       "available": true
     },
     {
@@ -1272,6 +1393,7 @@
       "tag": "",
       "image": "",
       "cat": "SANDWICH",
+      "also": [],
       "available": true
     },
     {
@@ -1282,6 +1404,7 @@
       "tag": "",
       "image": "",
       "cat": "SANDWICH",
+      "also": [],
       "available": true
     },
     {
@@ -1292,6 +1415,7 @@
       "tag": "",
       "image": "",
       "cat": "SANDWICH",
+      "also": [],
       "available": true
     },
     {
@@ -1302,6 +1426,7 @@
       "tag": "",
       "image": "",
       "cat": "GELATO",
+      "also": [],
       "available": true
     },
     {
@@ -1312,6 +1437,7 @@
       "tag": "",
       "image": "",
       "cat": "SWEET CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -1322,6 +1448,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_PISTACHE.png",
       "cat": "SWEET CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -1332,6 +1459,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_SIMPLE.png",
       "cat": "SWEET CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -1342,6 +1470,7 @@
       "tag": "",
       "image": "/api/image/0a1bb0a2-1272-468d-813a-003b4cd5683a",
       "cat": "SWEET CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -1352,6 +1481,7 @@
       "tag": "",
       "image": "Brunch_Co_CROISSANT_CHOCOLAT.png",
       "cat": "SWEET CROISSANTS",
+      "also": [],
       "available": true
     },
     {
@@ -1362,6 +1492,7 @@
       "tag": "",
       "image": "",
       "cat": "COLD DRINKS",
+      "also": [],
       "available": true
     }
   ],
