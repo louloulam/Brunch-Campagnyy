@@ -384,7 +384,7 @@
       "image": "Brunch_Co_CROISSANT_SMOCKED_CHICKEN.png",
       "cat": "SAVORY CROISSANTS",
       "also": [],
-      "available": true
+      "available": false
     },
     {
       "id": "p033",
@@ -1363,7 +1363,7 @@
       "image": "Brunch_Co_CHEESES_BRUNCH.png",
       "cat": "CLASSICS",
       "also": [],
-      "available": true
+      "available": false
     },
     {
       "id": "p122",
