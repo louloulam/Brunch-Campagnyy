@@ -29,7 +29,9 @@
   "hiddenCats": [
     "AFFOGATO",
     "GELATO",
-    "CAKES"
+    "CAKES",
+    "BROWNIES",
+    "CHEESE-CAKE"
   ],
   "items": [
     {
@@ -910,7 +912,7 @@
       "image": "Brunch_Co_EGGPLANT_TOAST.png",
       "cat": "SAVORY TOASTS",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p081",
