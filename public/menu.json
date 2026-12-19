@@ -31,8 +31,7 @@
     "GELATO",
     "CAKES",
     "BROWNIES",
-    "CHEESE-CAKE",
-    "TIRAMISU"
+    "CHEESE-CAKE"
   ],
   "items": [
     {
@@ -902,7 +901,7 @@
       "image": "Brunch_Co_MUSHROOM_TOAST.png",
       "cat": "SAVORY TOASTS",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p080",
@@ -1001,7 +1000,7 @@
       "image": "/api/image/3e733b68-2f50-4049-acc9-f453e5dc101c",
       "cat": "SAVORY TOASTS",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p089",
