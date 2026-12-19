@@ -208,7 +208,7 @@
       "image": "Brunch_Co_JUS_DE_FRAISE.png",
       "cat": "NATURAL JUICE",
       "also": [],
-      "available": true
+      "available": false
     },
     {
       "id": "p017",
@@ -241,7 +241,7 @@
       "image": "Brunch_Co_JUS_DE_BANANE.png",
       "cat": "NATURAL JUICE",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p020",
@@ -791,7 +791,7 @@
       "image": "Brunch_Co_STRAWBERRY.png",
       "cat": "MILKSHAKES",
       "also": [],
-      "available": true
+      "available": false
     },
     {
       "id": "p070",
@@ -1363,7 +1363,7 @@
       "image": "Brunch_Co_CHEESES_BRUNCH.png",
       "cat": "CLASSICS",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p122",
@@ -1374,7 +1374,7 @@
       "image": "Brunch_Co_MUSHROOM_BRUNCH.png",
       "cat": "CLASSICS",
       "also": [],
-      "available": false
+      "available": true
     },
     {
       "id": "p123",
